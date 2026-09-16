@@ -21,6 +21,7 @@ How does employee satisfaction vary across the organization?
 How are employees distributed by job role?
 What are the hiring and termination trends?
 How does employee performance vary across different groups?
+
 📊 Key Performance Indicators (KPIs)
 
 The dashboard focuses on several important HR metrics:
@@ -35,6 +36,7 @@ Average Salary	Average employee salary
 Average Years at Company	Average employee tenure
 Employee Satisfaction	Employee satisfaction measurement
 Performance Rating	Employee performance measurement
+
 🛠️ Tools & Technologies
 Data Visualization
 Tableau
@@ -50,6 +52,7 @@ KPI Cards
 Interactive Dashboards
 Data Visualization
 HR Metrics
+
 📑 Dashboard Structure
 
 The Tableau project contains multiple analytical views designed to provide both a high-level overview and detailed HR insights.
@@ -169,6 +172,7 @@ Job role
 Department
 Performance
 Tenure
+
 📅 Hiring & Termination Trends
 
 The dashboard can also be used to analyze employee movement over time.
@@ -182,19 +186,6 @@ Employee turnover
 
 Time-based analysis provides a better understanding of how the organization's workforce changes over time.
 
-📈 Dashboard Preview
-
-Add screenshots of your Tableau dashboards to the repository.
-
-Recommended structure:
-
-images/
-├── hr_summary.png
-├── demographics.png
-├── performance.png
-└── attrition.png
-
-Then display them in the README:
 
 ## 📊 Dashboard Preview
 
@@ -229,47 +220,6 @@ Workforce changes over time
 
 Note: Specific numerical insights should be added after validating the final dashboard results.
 
-📂 Project Structure
-
-A recommended GitHub repository structure is:
-
-HR-Analytics-Tableau/
-│
-├── data/
-│   └── HumanResources.csv
-│
-├── tableau/
-│   └── HR_Dashboard.twbx
-│
-├── images/
-│   ├── hr_summary.png
-│   ├── demographics.png
-│   ├── performance.png
-│   └── attrition.png
-│
-└── README.md
-🚀 How to Use This Project
-1. Clone the repository
-git clone https://github.com/yourusername/hr-analytics-tableau.git
-2. Open the Tableau workbook
-
-Open the Tableau workbook located in:
-
-tableau/HR_Dashboard.twbx
-
-using Tableau Desktop.
-
-3. Explore the dashboard
-
-Use the available:
-
-Filters
-Parameters
-Interactive charts
-Dashboard navigation
-Employee dimensions
-
-to explore different aspects of the workforce.
 
 🧠 Skills Demonstrated
 
@@ -287,6 +237,7 @@ Data Transformation
 Interactive Visualization
 Business Intelligence
 Business Insight Generation
+
 🎓 What I Learned
 
 Through this project, I strengthened my ability to:
