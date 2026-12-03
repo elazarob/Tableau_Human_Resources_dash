@@ -169,11 +169,11 @@ Time-based analysis provides a better understanding of how the organization's wo
 
 ### HR Summary
 
-![HR Summary Dashboard](images/HR_Summary_Dashboard.png)
+![HR Summary Dashboard](HR_Summary_Dashboard.png)
 
 ### Details
 
-![Employee Details Dashboard](images/HR_Details.png)
+![Employee Details Dashboard](HR_Details.png)
 
 ### Attrition
 
