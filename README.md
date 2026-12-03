@@ -199,7 +199,6 @@ Time-based analysis provides a better understanding of how the organization's wo
 
 ### Attrition
 
-![Employee Attrition Dashboard](images/attrition.png)
 💡 Business Insights
 
 The analysis can help HR stakeholders identify:
