@@ -191,15 +191,11 @@ Time-based analysis provides a better understanding of how the organization's wo
 
 ### HR Summary
 
-![HR Summary Dashboard](images/hr_summary.png)
+![HR Summary Dashboard](images/HR_Summary_Dashboard.png)
 
-### Demographics
+### Details
 
-![HR Demographics Dashboard](images/demographics.png)
-
-### Performance
-
-![Employee Performance Dashboard](images/performance.png)
+![Employee Details Dashboard](images/HR_Details.png)
 
 ### Attrition
 
