@@ -1,226 +1,77 @@
-#  HR Analytics Dashboard | Tableau
-📌 Project Overview
+# HR Analytics Dashboard | Tableau
 
-This project is an end-to-end HR Analytics Dashboard developed using Tableau.
+## 📌 Project Overview
 
-The objective of this project is to analyze employee data and provide insights into workforce demographics, employee performance, hiring trends, employee satisfaction, and attrition.
+This project is an end-to-end **HR Analytics Dashboard** built in **Tableau** using two interactive views—**Overview** and **Details**—to help HR teams and stakeholders explore workforce headcount, hiring and terminations, demographics, compensation, performance, and individual employee records.
 
-The project transforms raw Human Resources data into an interactive Tableau dashboard that allows HR teams and business stakeholders to monitor workforce metrics and identify important trends.
+---
 
-🎯 Business Objective
+## 🎯 Business Objectives
 
-The main objective of this project is to provide a comprehensive view of the organization's workforce and answer key HR-related business questions:
+The dashboard is designed to answer key workforce questions:
+* How many active employees are currently in the organization, and how do hiring and termination counts compare?
+* How is headcount and termination activity distributed across departments and locations (HQ vs. Branch)?
+* What is the workforce breakdown by gender, age group, and education level?
+* How do performance ratings and salaries vary across education levels, age, and job roles?
+* How can HR filter and inspect individual employee records, salaries, hire/termination years, and length of employment?
 
-How many employees are currently in the organization?
-What is the employee attrition rate?
-How is the workforce distributed by department?
-What is the gender and age distribution?
-How many employees are active or inactive?
-Which departments have the highest attrition?
-How does employee satisfaction vary across the organization?
-How are employees distributed by job role?
-What are the hiring and termination trends?
-How does employee performance vary across different groups?
+---
 
-📊 Key Performance Indicators (KPIs)
+## 📊 Key Metrics & Dimensions Covered
 
-The dashboard focuses on several important HR metrics:
+| Area | Metrics & Dimensions Shown |
+| :--- | :--- |
+| **Workforce & Turnover** | Active Employees (`7,984`), Hired (`8,950`), Terminated (`966`), Hire & Termination trends |
+| **Organization & Location** | Departments (Operations, Sales, Customer Service, IT, Marketing, Finance, HR), Location map, HQ (`70%`) vs. Branch (`30%`) |
+| **Demographics & Performance** | Gender (`46%` Female, `54%` Male), Age brackets (`<25` to `55+`), Education levels, Performance ratings (`Excellent`, `Good`, `Satisfactory`, `Needs Improvement`) |
+| **Compensation & Tenure** | Salary by Education & Gender, Age vs. Salary scatter plot (with role labels & averages), Salary range (`$51,835`–`$149,377`), Length of Employment (`0`–`11` years) |
 
-KPI	Description
-Total Employees	Total number of employees in the organization
-Active Employees	Number of currently active employees
-Inactive Employees	Number of employees who are no longer active
-Attrition Rate	Percentage of employees who have left the organization
-Average Age	Average age of employees
-Average Salary	Average employee salary
-Average Years at Company	Average employee tenure
-Employee Satisfaction	Employee satisfaction measurement
-Performance Rating	Employee performance measurement
+---
 
-🛠️ Tools & Technologies
-Data Visualization
-Tableau
-Data Preparation
-Excel / CSV
-Data Cleaning
-Data Transformation
-Analytics
-Calculated Fields
-Parameters
-Filters
-KPI Cards
-Interactive Dashboards
-Data Visualization
-HR Metrics
+## 🛠️ Tools & Techniques
 
-📑 Dashboard Structure
+* **Tableau** (Interactive Dashboards, Filters, Range Sliders, Cross-Filtering / Click-to-Filter)
+* **Data Preparation:** Excel / CSV data cleaning and formatting
+* **Visualizations:** KPI cards, sparklines/trend lines, stacked/ranked bar charts, donut charts, dot/range plots, scatter plot, geographic map, and employee detail table
 
-The Tableau project contains multiple analytical views designed to provide both a high-level overview and detailed HR insights.
+---
 
-1. HR Summary
+## 📑 Dashboard Structure
 
-The HR Summary Dashboard provides an overview of the organization's workforce.
+### 1. Overview (`HR_Summary_Dashboard.png`)
+Provides a high-level snapshot of workforce activity and compensation with global filters for **Gender**, **Status**, **Location**, and **Hiredate**:
+* **Overview:** Tracks **Active Employees**, **Hired**, and **Terminated** counts with trend lines, department rankings (1–7), and a location view comparing **HQ** and **Branch**.
+* **Demographics:** Displays **Gender** distribution, **Education & Age** breakdown, and an **Education & Performance** matrix.
+* **Income:** Compares salary ranges by **Education & Gender** alongside an **Age vs. Salary** scatter plot with average reference lines and job role callouts.
 
-It focuses on key metrics such as:
+### 2. Details (`HR_Details.png`)
+Provides granular, filterable employee-level records for deeper investigation:
+* **Multi-Dimensional Filters:** Filter by **Employee ID**, **Full Name**, **Gender**, **Education Level**, **Job Title**, **Department**, **Location**, **State**, **City**, **Salary** slider, **Status**, **Year of Hiredate**, **Year of Termdate**, and **Length of Employment** slider.
+* **Employee Table:** Lists each employee's ID, name, age, education, job title, department, city/state, salary, hiring status/date, and tenure bar.
 
-Total employees
-Active employees
-Inactive employees
-Attrition
-Average age
-Average salary
-Employee tenure
+---
 
-The dashboard provides an interactive overview that allows users to understand the overall state of the workforce.
+## 🖼️ Dashboard Preview
 
-2. Demographics Analysis
-
-The demographics analysis focuses on the characteristics of the organization's workforce.
-
-The analysis includes dimensions such as:
-
-Gender
-Age
-Marital status
-Education
-Department
-Job role
-Location
-
-This allows HR stakeholders to understand the composition of the workforce and identify demographic patterns.
-
-3. Employee Performance
-
-The performance analysis examines employee performance across different organizational dimensions.
-
-The analysis can include:
-
-Performance ratings
-Job roles
-Departments
-Employee tenure
-Satisfaction levels
-
-This helps identify patterns in employee performance and provides a basis for further HR analysis.
-
-4. Attrition Analysis
-
-The attrition analysis focuses on employee turnover.
-
-Key metrics include:
-
-Number of employees who left
-Attrition rate
-Attrition by department
-Attrition by job role
-Attrition by age
-Attrition by gender
-Attrition by tenure
-Attrition by other employee characteristics
-
-This analysis helps identify groups with higher employee turnover.
-
-🔎 Key Analysis Areas
-👥 Workforce Analysis
-
-The dashboard provides an overview of the organization's workforce, including employee counts and demographic characteristics.
-
-The analysis helps answer questions such as:
-
-How is the workforce distributed across departments, roles, and demographic groups?
-
-📉 Attrition Analysis
-
-Employee attrition is one of the main areas of analysis.
-
-The dashboard examines attrition across different dimensions to identify patterns in employee turnover.
-
-For example:
-
-Department
-Job role
-Gender
-Years at company
-
-The project analyzes employee satisfaction and its relationship with other workforce characteristics.
-
-Satisfaction can be explored alongside:
-
-Job role
-Department
-Performance
-Tenure
-
-📅 Hiring & Termination Trends
-
-The dashboard can also be used to analyze employee movement over time.
-
-This includes:
-
-Hiring trends
-Termination trends
-Workforce growth
-Employee turnover
-
-Time-based analysis provides a better understanding of how the organization's workforce changes over time.
-
-
-## 📊 Dashboard Preview
-
-### HR Summary
-
+### Overview Dashboard
 ![HR Summary Dashboard](HR_Summary_Dashboard.png)
 
-### Details
-
+### Details Dashboard
 ![Employee Details Dashboard](HR_Details.png)
 
-### Attrition
+---
 
-💡 Business Insights
+## 💡 Potential Business Insights
 
-The analysis can help HR stakeholders identify:
+* **Department & Location Focus:** Compare hiring vs. termination volume across the 7 departments and between HQ and Branch locations to spot high-turnover areas.
+* **Education, Age & Pay Alignment:** Examine how salary progression across age and education levels aligns with performance ratings and specific roles.
+* **Targeted Drill-Down:** Use the **Details** view to isolate specific departments, locations, salary bands, or tenure lengths (such as employees nearing milestone years).
 
-Workforce distribution across departments and job roles
-Employee attrition patterns
-Demographic characteristics of the workforce
-Departments with higher employee turnover
-Job roles associated with higher attrition
-Relationships between employee satisfaction and attrition
-Employee performance patterns
-Hiring and termination trends
-Workforce changes over time
+---
 
-Note: Specific numerical insights should be added after validating the final dashboard results.
+## 🧠 Skills Demonstrated
 
-
-🧠 Skills Demonstrated
-
-This project demonstrates practical skills in:
-
-Data Analysis
-Data Visualization
-Tableau
-Dashboard Design
-HR Analytics
-KPI Development
-Calculated Fields
-Data Cleaning
-Data Transformation
-Interactive Visualization
-Business Intelligence
-Business Insight Generation
-
-🎓 What I Learned
-
-Through this project, I strengthened my ability to:
-
-Build interactive Tableau dashboards
-Transform raw HR data into meaningful insights
-Design dashboards for business stakeholders
-Create and use calculated fields
-Analyze employee attrition
-Analyze workforce demographics
-Build HR-related KPIs
-Communicate business insights through data visualization
-Design a complete end-to-end analytics project
+* End-to-end HR data exploration and dashboard design in Tableau
+* Building executive summary views alongside granular drill-down tables
+* Designing intuitive filters, cross-filtering interactions, and scannable visual hierarchies
+* Translating workforce metrics into actionable HR questions
