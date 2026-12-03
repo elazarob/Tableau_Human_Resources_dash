@@ -139,35 +139,13 @@ For example:
 
 Department
 Job role
-Age group
 Gender
 Years at company
-Job satisfaction
-Performance
-📊 Department Analysis
-
-The project analyzes employee distribution and attrition across departments.
-
-This allows HR stakeholders to compare departments and identify areas that may require further investigation.
-
-💼 Job Role Analysis
-
-Employee data is also analyzed by job role.
-
-This includes examining:
-
-Number of employees
-Attrition
-Performance
-Satisfaction
-Employee demographics
-😊 Employee Satisfaction
 
 The project analyzes employee satisfaction and its relationship with other workforce characteristics.
 
 Satisfaction can be explored alongside:
 
-Attrition
 Job role
 Department
 Performance
